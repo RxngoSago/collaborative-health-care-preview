@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Careers in care</title>
+<meta name="claude:search" content="Careers page for a care agency with a four-step job application form. Applicants choose which kinds of care work they want, rank them in order of preference, pick role, hours and shifts, add experience, checks and contact details, then review and send. Deep teal header in the logo's colours with a calm single-column form.">
+<meta name="description" content="Work in home care, supported living, care homes, hospitals or children's activities with Collaborative Health Care in Burnham. Choose the work you prefer and apply in about 10 minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjQiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1LjUgNikgc2NhbGUoLjc3KSI+PGNpcmNsZSBjeD0iMTUiIGN5PSI4LjUiIHI9IjQuNiIgZmlsbD0iIzFmOWZjNiIvPjxjaXJjbGUgY3g9IjMzIiBjeT0iOC41IiByPSI0LjYiIGZpbGw9IiNjODM2MmYiLz4KPHBhdGggZD0iTTIzLjQgNDMgQzE0IDM2IDUgMjkgNi41IDIxLjUgQzggMTUuNSAxNS41IDE0LjUgMjEuNSAxOS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjlmYzYiIHN0cm9rZS13aWR0aD0iNS4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTI0LjYgNDMgQzM0IDM2IDQzIDI5IDQxLjUgMjEuNSBDNDAgMTUuNSAzMi41IDE0LjUgMjYuNSAxOS41IiBmaWxsPSJub25lIiBzdHJva2U9IiNjODM2MmYiIHN0cm9rZS13aWR0aD0iNS4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PC9zdmc+">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.next{list-style:none;counter-reset:n;margin:0;padding:22px 24px;background:var(--field2);border-radius:16px}
+.next li{counter-increment:n;position:relative;padding:0 0 16px 46px;color:#dcf1f7}
+.next li:last-child{padding-bottom:0}
+.next li::before{content:counter(n);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--sunink);font:600 16px/32px Lexend,sans-serif;text-align:center}
+.next b{color:#fff;display:block}
+.apply{max-width:760px;margin:0 auto}
+.progress{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;list-style:none;padding:0;margin:0 0 30px;font-size:14px}
+.progress li{border-top:5px solid var(--line);padding-top:8px;color:var(--muted)}
+.progress li.on{border-color:var(--sun);color:var(--ink);font-weight:700}
+.progress li.done{border-color:var(--field);color:var(--ink)}
+@media(max-width:520px){.progress li span{display:none}}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}}
+.areas label{font-weight:400;margin:0;display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 12px;padding:14px 16px;border:2px solid var(--line);border-radius:14px;cursor:pointer;background:var(--card)}
+.areas input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--field)}
+.areas b{font-family:Lexend,sans-serif;font-weight:600}
+.areas span{grid-column:2;color:var(--muted);font-size:15px;line-height:1.4}
+.areas label:has(input:checked){border-color:var(--field);background:var(--band);box-shadow:inset 6px 0 0 var(--sun)}
+.areas label:has(input:focus-visible){outline:3px solid var(--sun);outline-offset:2px}
+.rank{margin:16px 0 0;padding:16px;border-radius:14px;background:var(--band)}
+.rank ol{list-style:none;margin:10px 0 0;padding:0}
+.rank li{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--card);border:2px solid var(--line);border-radius:10px;margin-bottom:6px}
+.rank li .n{font:600 15px Lexend,sans-serif;width:28px;height:28px;border-radius:50%;background:var(--field);color:#fff;display:grid;place-items:center;flex:none}
+.rank li:first-child .n{background:var(--sun);color:var(--sunink)}
+.rank li .t{flex:1}.rank li small{color:var(--muted);display:block}
+.rank button{width:44px;height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;font-size:18px}
+.rank button:disabled{opacity:.35;cursor:default}
+.nav{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;margin-top:12px;padding-top:22px;border-top:2px solid var(--line)}
+.errsum{background:color-mix(in srgb,var(--err) 10%,var(--bg));border:2px solid var(--err);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+.errsum ul{margin:6px 0 0;padding-left:1.2em}.errsum a{color:var(--err);font-weight:700}
+fieldset[aria-invalid=true]{border-left:4px solid var(--err);padding-left:12px}
+.review{margin:0}.review>div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.review dt{font-weight:700}.review dd{margin:0}
+@media(max-width:520px){.review>div{grid-template-columns:minmax(0,1fr)}}
+.linkbtn{background:none;border:0;color:var(--link);text-decoration:underline;font:inherit;cursor:pointer;padding:10px 0;min-height:44px}
+.donebox{text-align:center;padding:40px 20px;background:var(--band);border-radius:16px}
+.donebox svg{width:72px;height:72px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Collaborative Health Care, home">
+    <svg viewBox="0 0 348 124" height="52" aria-hidden="true" focusable="false"><svg x="0" y="0" width="120" height="120" viewBox="0 0 48 48"><circle cx="15" cy="8.5" r="4.6" fill="#1f9fc6"/><circle cx="33" cy="8.5" r="4.6" fill="#e0483f"/>
+<path d="M23.4 43 C14 36 5 29 6.5 21.5 C8 15.5 15.5 14.5 21.5 19.5" fill="none" stroke="#1f9fc6" stroke-width="5.2" stroke-linecap="round"/>
+<path d="M24.6 43 C34 36 43 29 41.5 21.5 C40 15.5 32.5 14.5 26.5 19.5" fill="none" stroke="#e0483f" stroke-width="5.2" stroke-linecap="round"/></svg><path d="M150.849609375 48.3984375C156.427734375 48.3984375 160.677734375 44.9453125 161.5078125 39.5498046875H157.05859375C156.361328125 42.6875 154.037109375 44.4638671875 150.8828125 44.4638671875C146.333984375 44.4638671875 143.611328125 40.9609375 143.611328125 35.6484375C143.611328125 30.302734375 146.3505859375 26.7998046875 150.8828125 26.7998046875C154.0537109375 26.7998046875 156.3779296875 28.5927734375 157.0419921875 31.7470703125H161.5078125C160.677734375 26.3349609375 156.427734375 22.865234375 150.849609375 22.865234375C144.0263671875 22.865234375 139.1953125 27.87890625 139.1953125 35.6484375C139.1953125 43.3681640625 144.0263671875 48.3984375 150.849609375 48.3984375ZM172.33203125 48.3984375C177.4951171875 48.3984375 180.9814453125 44.6962890625 180.9814453125 39.2509765625C180.9814453125 33.8056640625 177.4951171875 30.0703125 172.33203125 30.0703125C167.1689453125 30.0703125 163.6826171875 33.8056640625 163.6826171875 39.2509765625C163.6826171875 44.6962890625 167.1689453125 48.3984375 172.33203125 48.3984375ZM172.33203125 44.8955078125C169.6259765625 44.8955078125 167.916015625 42.75390625 167.916015625 39.2509765625C167.916015625 35.7314453125 169.642578125 33.5732421875 172.33203125 33.5732421875C175.0048828125 33.5732421875 176.7314453125 35.748046875 176.7314453125 39.2509765625C176.7314453125 42.7373046875 175.021484375 44.8955078125 172.33203125 44.8955078125ZM188.0537109375 23.263671875H183.8701171875V48.0H188.0537109375ZM195.9560546875 23.263671875H191.7724609375V48.0H195.9560546875ZM205.0205078125 48.2822265625C207.8759765625 48.2822265625 209.353515625 47.0869140625 210.18359375 45.5263671875H210.25V48.0H214.3671875V36.046875C214.3671875 32.39453125 211.6611328125 30.1201171875 207.095703125 30.1201171875C202.513671875 30.1201171875 199.658203125 32.427734375 199.458984375 35.9140625H203.4931640625C203.609375 34.4365234375 204.970703125 33.3740234375 207.0126953125 33.3740234375C209.021484375 33.3740234375 210.216796875 34.4365234375 210.216796875 35.9306640625V36.0634765625C210.216796875 37.2587890625 209.1044921875 37.30859375 205.8505859375 37.673828125C202.2314453125 38.0556640625 198.9609375 39.03515625 198.9609375 43.01953125C198.9609375 46.5224609375 201.5341796875 48.2822265625 205.0205078125 48.2822265625ZM206.0498046875 45.177734375C204.2236328125 45.177734375 203.044921875 44.3642578125 203.044921875 42.986328125C203.044921875 41.392578125 204.572265625 40.7451171875 206.365234375 40.4794921875C208.091796875 40.2138671875 209.71875 39.9482421875 210.2333984375 39.6162109375V41.5087890625C210.2333984375 43.55078125 208.7890625 45.177734375 206.0498046875 45.177734375ZM227.5322265625 48.3486328125C232.1142578125 48.3486328125 235.119140625 44.6796875 235.119140625 39.2177734375C235.119140625 33.822265625 232.064453125 30.1201171875 227.548828125 30.1201171875C225.2744140625 30.1201171875 223.4150390625 31.033203125 222.2861328125 32.958984375H222.2529296875V23.263671875H218.0693359375V48.0H222.1865234375V45.3271484375H222.2197265625C223.3154296875 47.3525390625 225.2412109375 48.3486328125 227.5322265625 48.3486328125ZM226.552734375 44.845703125C223.8134765625 44.845703125 222.0205078125 42.6376953125 222.0205078125 39.2177734375C222.0205078125 35.814453125 223.8134765625 33.58984375 226.552734375 33.58984375C229.142578125 33.58984375 230.8857421875 35.5986328125 230.8857421875 39.2177734375C230.8857421875 42.853515625 229.142578125 44.845703125 226.552734375 44.845703125ZM245.8603515625 48.3984375C251.0234375 48.3984375 254.509765625 44.6962890625 254.509765625 39.2509765625C254.509765625 33.8056640625 251.0234375 30.0703125 245.8603515625 30.0703125C240.697265625 30.0703125 237.2109375 33.8056640625 237.2109375 39.2509765625C237.2109375 44.6962890625 240.697265625 48.3984375 245.8603515625 48.3984375ZM245.8603515625 44.8955078125C243.154296875 44.8955078125 241.4443359375 42.75390625 241.4443359375 39.2509765625C241.4443359375 35.7314453125 243.1708984375 33.5732421875 245.8603515625 33.5732421875C248.533203125 33.5732421875 250.259765625 35.748046875 250.259765625 39.2509765625C250.259765625 42.7373046875 248.5498046875 44.8955078125 245.8603515625 44.8955078125ZM257.3984375 48.0H261.58203125V38.072265625C261.58203125 35.3330078125 263.1259765625 33.955078125 265.1181640625 33.955078125C265.9482421875 33.955078125 266.7783203125 34.0380859375 267.09375 34.087890625V30.369140625C266.76171875 30.3359375 266.296875 30.302734375 265.732421875 30.302734375C263.474609375 30.302734375 262.1298828125 31.365234375 261.482421875 33.3740234375H261.4326171875V30.46875H257.3984375ZM274.8466796875 48.2822265625C277.7021484375 48.2822265625 279.1796875 47.0869140625 280.009765625 45.5263671875H280.076171875V48.0H284.193359375V36.046875C284.193359375 32.39453125 281.4873046875 30.1201171875 276.921875 30.1201171875C272.33984375 30.1201171875 269.484375 32.427734375 269.28515625 35.9140625H273.3193359375C273.435546875 34.4365234375 274.796875 33.3740234375 276.8388671875 33.3740234375C278.84765625 33.3740234375 280.04296875 34.4365234375 280.04296875 35.9306640625V36.0634765625C280.04296875 37.2587890625 278.9306640625 37.30859375 275.6767578125 37.673828125C272.0576171875 38.0556640625 268.787109375 39.03515625 268.787109375 43.01953125C268.787109375 46.5224609375 271.3603515625 48.2822265625 274.8466796875 48.2822265625ZM275.8759765625 45.177734375C274.0498046875 45.177734375 272.87109375 44.3642578125 272.87109375 42.986328125C272.87109375 41.392578125 274.3984375 40.7451171875 276.19140625 40.4794921875C277.91796875 40.2138671875 279.544921875 39.9482421875 280.0595703125 39.6162109375V41.5087890625C280.0595703125 43.55078125 278.615234375 45.177734375 275.8759765625 45.177734375ZM297.142578125 30.46875H293.5732421875V25.6875H289.373046875V30.46875H286.318359375V33.8388671875H289.373046875V43.583984375C289.373046875 46.5888671875 291.0498046875 48.0 294.619140625 48.0H297.142578125V44.6298828125H295.349609375C293.98828125 44.6298828125 293.5732421875 44.21484375 293.5732421875 42.9697265625V33.8388671875H297.142578125ZM299.7822265625 48.0H303.9658203125V30.46875H299.7822265625ZM301.8740234375 27.8623046875C303.3017578125 27.8623046875 304.380859375 26.8330078125 304.380859375 25.4716796875C304.380859375 24.126953125 303.3017578125 23.09765625 301.8740234375 23.09765625C300.4462890625 23.09765625 299.3671875 24.126953125 299.3671875 25.4716796875C299.3671875 26.8330078125 300.4462890625 27.8623046875 301.8740234375 27.8623046875ZM312.71484375 48.0H317.296875L323.8876953125 30.46875H319.5048828125L316.3505859375 39.599609375C315.90234375 40.9775390625 315.4873046875 42.3720703125 315.072265625 43.75C314.640625 42.3720703125 314.208984375 40.9775390625 313.7607421875 39.599609375L310.556640625 30.46875H306.1240234375ZM333.7822265625 48.3984375C337.8828125 48.3984375 341.13671875 46.0244140625 341.80078125 42.587890625H337.8828125C337.4013671875 44.08203125 335.990234375 45.0947265625 333.8818359375 45.0947265625C331.0595703125 45.0947265625 329.4326171875 43.185546875 329.3330078125 40.330078125H342.0166015625V39.1845703125C342.0166015625 33.8056640625 338.6630859375 30.0703125 333.6162109375 30.0703125C328.7021484375 30.0703125 325.232421875 33.921875 325.232421875 39.2509765625C325.232421875 44.5634765625 328.51953125 48.3984375 333.7822265625 48.3984375ZM329.3662109375 37.44140625C329.6484375 34.9345703125 331.2587890625 33.390625 333.6826171875 33.390625C336.1064453125 33.390625 337.7333984375 34.9345703125 337.9990234375 37.44140625Z" fill="#ffffff"/><path d="M140.05859375 88.0H144.44140625V77.275390625H155.8466796875V88.0H160.24609375V63.263671875H155.8466796875V73.4736328125H144.44140625V63.263671875H140.05859375ZM171.900390625 88.3984375C176.0009765625 88.3984375 179.2548828125 86.0244140625 179.9189453125 82.587890625H176.0009765625C175.51953125 84.08203125 174.1083984375 85.0947265625 172.0 85.0947265625C169.177734375 85.0947265625 167.55078125 83.185546875 167.451171875 80.330078125H180.134765625V79.1845703125C180.134765625 73.8056640625 176.78125 70.0703125 171.734375 70.0703125C166.8203125 70.0703125 163.3505859375 73.921875 163.3505859375 79.2509765625C163.3505859375 84.5634765625 166.6376953125 88.3984375 171.900390625 88.3984375ZM167.484375 77.44140625C167.7666015625 74.9345703125 169.376953125 73.390625 171.80078125 73.390625C174.224609375 73.390625 175.8515625 74.9345703125 176.1171875 77.44140625ZM188.3193359375 88.2822265625C191.1748046875 88.2822265625 192.65234375 87.0869140625 193.482421875 85.5263671875H193.548828125V88.0H197.666015625V76.046875C197.666015625 72.39453125 194.9599609375 70.1201171875 190.39453125 70.1201171875C185.8125 70.1201171875 182.95703125 72.427734375 182.7578125 75.9140625H186.7919921875C186.908203125 74.4365234375 188.26953125 73.3740234375 190.3115234375 73.3740234375C192.3203125 73.3740234375 193.515625 74.4365234375 193.515625 75.9306640625V76.0634765625C193.515625 77.2587890625 192.4033203125 77.30859375 189.1494140625 77.673828125C185.5302734375 78.0556640625 182.259765625 79.03515625 182.259765625 83.01953125C182.259765625 86.5224609375 184.8330078125 88.2822265625 188.3193359375 88.2822265625ZM189.3486328125 85.177734375C187.5224609375 85.177734375 186.34375 84.3642578125 186.34375 82.986328125C186.34375 81.392578125 187.87109375 80.7451171875 189.6640625 80.4794921875C191.390625 80.2138671875 193.017578125 79.9482421875 193.5322265625 79.6162109375V81.5087890625C193.5322265625 83.55078125 192.087890625 85.177734375 189.3486328125 85.177734375ZM205.5517578125 63.263671875H201.3681640625V88.0H205.5517578125ZM218.517578125 70.46875H214.9482421875V65.6875H210.748046875V70.46875H207.693359375V73.8388671875H210.748046875V83.583984375C210.748046875 86.5888671875 212.4248046875 88.0 215.994140625 88.0H218.517578125V84.6298828125H216.724609375C215.36328125 84.6298828125 214.9482421875 84.21484375 214.9482421875 82.9697265625V73.8388671875H218.517578125ZM225.3408203125 78.0888671875C225.3408203125 75.1005859375 226.984375 73.7890625 229.17578125 73.7890625C231.4169921875 73.7890625 232.7119140625 75.1337890625 232.7119140625 77.70703125V88.0H236.912109375V77.04296875C236.912109375 72.5439453125 234.322265625 70.1201171875 230.6533203125 70.1201171875C228.2958984375 70.1201171875 226.5361328125 71.1328125 225.3408203125 73.0419921875V63.263671875H221.1572265625V88.0H225.3408203125ZM259.3076171875 88.3984375C264.8857421875 88.3984375 269.1357421875 84.9453125 269.9658203125 79.5498046875H265.5166015625C264.8193359375 82.6875 262.4951171875 84.4638671875 259.3408203125 84.4638671875C254.7919921875 84.4638671875 252.0693359375 80.9609375 252.0693359375 75.6484375C252.0693359375 70.302734375 254.80859375 66.7998046875 259.3408203125 66.7998046875C262.51171875 66.7998046875 264.8359375 68.5927734375 265.5 71.7470703125H269.9658203125C269.1357421875 66.3349609375 264.8857421875 62.865234375 259.3076171875 62.865234375C252.484375 62.865234375 247.6533203125 67.87890625 247.6533203125 75.6484375C247.6533203125 83.3681640625 252.484375 88.3984375 259.3076171875 88.3984375ZM278.2998046875 88.2822265625C281.1552734375 88.2822265625 282.6328125 87.0869140625 283.462890625 85.5263671875H283.529296875V88.0H287.646484375V76.046875C287.646484375 72.39453125 284.9404296875 70.1201171875 280.375 70.1201171875C275.79296875 70.1201171875 272.9375 72.427734375 272.73828125 75.9140625H276.7724609375C276.888671875 74.4365234375 278.25 73.3740234375 280.2919921875 73.3740234375C282.30078125 73.3740234375 283.49609375 74.4365234375 283.49609375 75.9306640625V76.0634765625C283.49609375 77.2587890625 282.3837890625 77.30859375 279.1298828125 77.673828125C275.5107421875 78.0556640625 272.240234375 79.03515625 272.240234375 83.01953125C272.240234375 86.5224609375 274.8134765625 88.2822265625 278.2998046875 88.2822265625ZM279.3291015625 85.177734375C277.5029296875 85.177734375 276.32421875 84.3642578125 276.32421875 82.986328125C276.32421875 81.392578125 277.8515625 80.7451171875 279.64453125 80.4794921875C281.37109375 80.2138671875 282.998046875 79.9482421875 283.5126953125 79.6162109375V81.5087890625C283.5126953125 83.55078125 282.068359375 85.177734375 279.3291015625 85.177734375ZM291.3486328125 88.0H295.5322265625V78.072265625C295.5322265625 75.3330078125 297.076171875 73.955078125 299.068359375 73.955078125C299.8984375 73.955078125 300.728515625 74.0380859375 301.0439453125 74.087890625V70.369140625C300.7119140625 70.3359375 300.2470703125 70.302734375 299.6826171875 70.302734375C297.4248046875 70.302734375 296.080078125 71.365234375 295.4326171875 73.3740234375H295.3828125V70.46875H291.3486328125ZM311.1875 88.3984375C315.2880859375 88.3984375 318.5419921875 86.0244140625 319.2060546875 82.587890625H315.2880859375C314.806640625 84.08203125 313.3955078125 85.0947265625 311.287109375 85.0947265625C308.46484375 85.0947265625 306.837890625 83.185546875 306.73828125 80.330078125H319.421875V79.1845703125C319.421875 73.8056640625 316.068359375 70.0703125 311.021484375 70.0703125C306.107421875 70.0703125 302.6376953125 73.921875 302.6376953125 79.2509765625C302.6376953125 84.5634765625 305.9248046875 88.3984375 311.1875 88.3984375ZM306.771484375 77.44140625C307.0537109375 74.9345703125 308.6640625 73.390625 311.087890625 73.390625C313.51171875 73.390625 315.138671875 74.9345703125 315.404296875 77.44140625Z" fill="#ffb3ad"/><path d="M142.970703125 114.0H144.833984375L148.5166015625 105.5625C148.912109375 104.6572265625 149.263671875 103.7431640625 149.6064453125 102.837890625C149.650390625 103.7431640625 149.7119140625 104.6572265625 149.80859375 105.5625L150.705078125 114.0H152.55078125L158.3076171875 100.904296875H156.6201171875L153.1572265625 109.078125C152.69140625 110.1767578125 152.2431640625 111.275390625 151.8212890625 112.3740234375C151.7685546875 111.275390625 151.6806640625 110.1767578125 151.5751953125 109.078125L150.7841796875 100.904296875H148.9560546875L145.4404296875 109.078125C144.95703125 110.1943359375 144.5087890625 111.310546875 144.0869140625 112.4267578125C144.04296875 111.310546875 143.9638671875 110.1943359375 143.8671875 109.078125L143.1025390625 100.904296875H141.5732421875ZM161.3046875 114.2109375C163.466796875 114.2109375 165.0400390625 113.0068359375 165.681640625 111.2314453125H164.1875C163.748046875 112.1982421875 162.74609375 112.8662109375 161.392578125 112.8662109375C159.6083984375 112.8662109375 159.142578125 111.64453125 159.142578125 110.3349609375C159.142578125 110.2734375 159.142578125 110.203125 159.142578125 110.1416015625C163.7568359375 110.09765625 165.9716796875 109.2890625 165.9716796875 107.1005859375C165.9716796875 105.4482421875 164.7060546875 104.5078125 162.81640625 104.5078125C159.880859375 104.5078125 157.666015625 106.79296875 157.666015625 110.2470703125C157.666015625 113.015625 159.16015625 114.2109375 161.3046875 114.2109375ZM159.2919921875 108.8759765625C159.669921875 107.197265625 160.7333984375 105.861328125 162.6669921875 105.861328125C163.853515625 105.861328125 164.46875 106.3359375 164.46875 107.1181640625C164.46875 108.2958984375 163.3173828125 108.849609375 159.2919921875 108.8759765625ZM175.3056640625 114.2109375C177.3974609375 114.2109375 179.1025390625 112.8046875 179.6650390625 110.9765625H178.126953125C177.6435546875 112.1103515625 176.73828125 112.857421875 175.349609375 112.857421875C173.8818359375 112.857421875 173.134765625 111.8994140625 173.134765625 110.3525390625C173.134765625 108.1025390625 174.435546875 105.861328125 176.685546875 105.861328125C178.056640625 105.861328125 178.6455078125 106.65234375 178.6806640625 107.7421875H180.1923828125C180.25390625 105.8701171875 178.8388671875 104.5078125 176.7294921875 104.5078125C173.6181640625 104.5078125 171.623046875 107.478515625 171.623046875 110.3876953125C171.623046875 112.6728515625 173.046875 114.2109375 175.3056640625 114.2109375ZM184.3408203125 114.17578125C185.544921875 114.17578125 186.6875 113.666015625 187.53125 112.59375H187.548828125L187.3203125 114.0H188.779296875L190.3173828125 104.71875H188.8583984375L188.6298828125 106.08984375H188.6123046875C188.1904296875 105.052734375 187.1357421875 104.54296875 185.931640625 104.54296875C183.5146484375 104.54296875 181.5810546875 106.494140625 181.1064453125 109.359375C180.640625 112.2158203125 181.923828125 114.17578125 184.3408203125 114.17578125ZM184.7890625 112.8310546875C183.1806640625 112.8310546875 182.2490234375 111.6357421875 182.6181640625 109.359375C182.99609375 107.0830078125 184.33203125 105.87890625 185.9404296875 105.87890625C187.6630859375 105.87890625 188.5244140625 107.2587890625 188.1728515625 109.359375C187.830078125 111.4599609375 186.51171875 112.8310546875 184.7890625 112.8310546875ZM191.0029296875 114.0H192.4970703125L193.4462890625 108.287109375C193.701171875 106.7138671875 194.703125 106.01953125 195.7314453125 106.01953125C196.162109375 106.01953125 196.513671875 106.08984375 196.6279296875 106.125L196.8740234375 104.630859375C196.759765625 104.61328125 196.5224609375 104.578125 196.25 104.578125C195.08984375 104.578125 194.2548828125 105.2197265625 193.75390625 106.177734375H193.71875L193.96484375 104.71875H192.541015625ZM200.6796875 114.2109375C202.841796875 114.2109375 204.4150390625 113.0068359375 205.056640625 111.2314453125H203.5625C203.123046875 112.1982421875 202.12109375 112.8662109375 200.767578125 112.8662109375C198.9833984375 112.8662109375 198.517578125 111.64453125 198.517578125 110.3349609375C198.517578125 110.2734375 198.517578125 110.203125 198.517578125 110.1416015625C203.1318359375 110.09765625 205.3466796875 109.2890625 205.3466796875 107.1005859375C205.3466796875 105.4482421875 204.0810546875 104.5078125 202.19140625 104.5078125C199.255859375 104.5078125 197.041015625 106.79296875 197.041015625 110.2470703125C197.041015625 113.015625 198.53515625 114.2109375 200.6796875 114.2109375ZM198.6669921875 108.8759765625C199.044921875 107.197265625 200.1083984375 105.861328125 202.0419921875 105.861328125C203.228515625 105.861328125 203.84375 106.3359375 203.84375 107.1181640625C203.84375 108.2958984375 202.6923828125 108.849609375 198.6669921875 108.8759765625Z" fill="#9be6f7"/></svg>
+  </a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
+  <nav aria-label="Main" id="mainnav"><a href="index.html#services">Services</a><a href="index.html#about">About us</a><a href="careers.html" aria-current="page">Careers</a><a href="index.html#contact">Contact</a></nav>
+  <a class="btn sun call" href="tel:+441753526507">Call 01753 526507</a>
+</div></header>
+
+<main>
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Work in care, doing the kind of work you enjoy</h1>
+    <p class="lede">We're looking for carers, healthcare assistants, support workers and registered nurses. Tell us where you'd most like to work, from home visits to hospital shifts, and we'll match you to work that suits you.</p>
+    <div class="btns"><a class="btn sun" href="#apply">Start your application</a></div>
+    <ul class="facts"><li>Takes about 10 minutes</li><li>Training supported</li><li>Flexible hours and shifts</li></ul>
+  </div>
+  <ol class="next" aria-label="What happens after you apply">
+    <li><b>Apply online</b>Choose the work you prefer and tell us about yourself.</li>
+    <li><b>We call you</b>A short chat about your preferences and availability.</li>
+    <li><b>Interview and checks</b>References, an enhanced DBS check and right to work.</li>
+    <li><b>Induction and training</b>We make sure you're ready and confident.</li>
+    <li><b>Start work</b>Shifts and placements that match what you asked for.</li>
+  </ol>
+</div></section>
+
+<section class="band" id="apply" aria-labelledby="apply-h"><div class="apply">
+  <h2 id="apply-h">Apply to join our team</h2>
+  <p class="note" style="margin-bottom:22px">Your answers are saved on this device as you go, so you can come back and finish later.</p>
+  <ol class="progress" id="progress">
+    <li>Step 1<span>: Your preferences</span></li><li>Step 2<span>: Experience</span></li><li>Step 3<span>: About you</span></li><li>Step 4<span>: Check and send</span></li>
+  </ol>
+
+  <form id="app" novalidate>
+    <div class="errsum" id="errsum" role="alert" tabindex="-1" hidden></div>
+
+    <div class="step" data-step="0">
+      <h3 tabindex="-1">Where would you like to work?</h3>
+      <fieldset id="f-areas"><legend>Choose all that interest you<span class="hint">Pick as many as you like. You can put them in order of preference next.</span></legend>
+        <div class="areas">
+          <label><input type="checkbox" name="areas" value="home"><b>Home care visits</b><span>Supporting people in their own homes with personal care, meals and company.</span></label>
+          <label><input type="checkbox" name="areas" value="supported"><b>Supported living</b><span>Helping adults live independently in their own home or a shared house.</span></label>
+          <label><input type="checkbox" name="areas" value="carehome"><b>Care and nursing homes</b><span>Agency shifts in residential and nursing homes.</span></label>
+          <label><input type="checkbox" name="areas" value="hospital"><b>Hospitals</b><span>Agency shifts on hospital wards.</span></label>
+          <label><input type="checkbox" name="areas" value="children"><b>Children's activities</b><span>Taking children and young people on outings and activities.</span></label>
+        </div>
+      </fieldset>
+      <div class="rank field" id="rank" hidden>
+        <b id="rank-h">Put them in order of preference</b><span class="hint">Your first choice is where we'll try to place you most often.</span>
+        <ol aria-labelledby="rank-h" id="rank-list"></ol>
+      </div>
+      <fieldset id="f-role"><legend>Which role are you applying for?</legend>
+        <div class="chips">
+          <label><input type="radio" name="role" value="Carer or healthcare assistant"> Carer or healthcare assistant</label>
+          <label><input type="radio" name="role" value="Senior carer"> Senior carer</label>
+          <label><input type="radio" name="role" value="Support worker"> Support worker</label>
+          <label><input type="radio" name="role" value="Registered nurse"> Registered nurse</label>
+          <label><input type="radio" name="role" value="Activity support worker"> Activity support worker</label>
+          <label><input type="radio" name="role" value="Not sure yet"> Not sure yet</label>
+        </div>
+      </fieldset>
+      <div class="row2" id="nurse" hidden>
+        <div class="field"><label for="pin">NMC PIN<span class="hint">For example 12A3456E</span></label><input id="pin" name="nmcPin" type="text" autocomplete="off" spellcheck="false"></div>
+        <div class="field"><label for="reg">Registration</label><select id="reg" name="nurseType"><option>Adult (RGN)</option><option>Mental health (RMN)</option><option>Learning disabilities (RNLD)</option><option>Children's (RNC)</option></select></div>
+      </div>
+      <fieldset id="f-hours"><legend>What hours do you want?</legend>
+        <div class="chips"><label><input type="checkbox" name="hours" value="Full-time"> Full-time</label><label><input type="checkbox" name="hours" value="Part-time"> Part-time</label><label><input type="checkbox" name="hours" value="Bank (flexible)"> Bank (pick up shifts when you can)</label></div>
+      </fieldset>
+      <fieldset id="f-shifts"><legend>Which shifts can you work?</legend>
+        <div class="chips"><label><input type="checkbox" name="shifts" value="Days"> Days</label><label><input type="checkbox" name="shifts" value="Evenings"> Evenings</label><label><input type="checkbox" name="shifts" value="Nights"> Nights</label><label><input type="checkbox" name="shifts" value="Weekends"> Weekends</label><label><input type="checkbox" name="shifts" value="Sleep-ins and waking nights"> Sleep-ins and waking nights</label></div>
+      </fieldset>
+      <fieldset id="f-travel"><legend>How will you get to work?<span class="hint">Home care visits usually need a driver with a car.</span></legend>
+        <div class="chips"><label><input type="radio" name="travel" value="Driver with own car"> I drive and have a car</label><label><input type="radio" name="travel" value="Driver, no car"> I drive but don't have a car</label><label><input type="radio" name="travel" value="Public transport"> Public transport</label></div>
+      </fieldset>
+    </div>
+
+    <div class="step" data-step="1" hidden>
+      <h3 tabindex="-1">Your experience and checks</h3>
+      <div class="field"><label for="years">How much care experience do you have?</label>
+        <select id="years" name="experience"><option value="">Choose one</option><option>None yet, I'm new to care</option><option>Less than 1 year</option><option>1 to 3 years</option><option>3 to 5 years</option><option>More than 5 years</option></select></div>
+      <fieldset><legend>Qualifications<span class="hint">Tick any you have. It's fine if you have none yet. We support training.</span></legend>
+        <div class="chips"><label><input type="checkbox" name="quals" value="Care Certificate"> Care Certificate</label><label><input type="checkbox" name="quals" value="Level 2 Health and Social Care"> Level 2 Health and Social Care</label><label><input type="checkbox" name="quals" value="Level 3 Health and Social Care"> Level 3</label><label><input type="checkbox" name="quals" value="Level 5 Leadership"> Level 5</label><label><input type="checkbox" name="quals" value="Nursing degree"> Nursing degree</label></div>
+      </fieldset>
+      <fieldset><legend>Experience with<span class="hint">Tick any you've supported people with.</span></legend>
+        <div class="chips"><label><input type="checkbox" name="skills" value="Dementia"> Dementia</label><label><input type="checkbox" name="skills" value="Learning disabilities"> Learning disabilities</label><label><input type="checkbox" name="skills" value="Autism"> Autism</label><label><input type="checkbox" name="skills" value="Mental health"> Mental health</label><label><input type="checkbox" name="skills" value="Physical disabilities"> Physical disabilities</label><label><input type="checkbox" name="skills" value="End of life care"> End of life care</label><label><input type="checkbox" name="skills" value="Giving medication"> Giving medication</label><label><input type="checkbox" name="skills" value="Hoists and moving and handling"> Hoists and moving and handling</label><label><input type="checkbox" name="skills" value="PEG feeding or catheter care"> PEG feeding or catheter care</label><label><input type="checkbox" name="skills" value="Children and young people"> Children and young people</label></div>
+      </fieldset>
+      <fieldset id="f-rtw"><legend>Do you have the right to work in the UK?</legend>
+        <div class="chips"><label><input type="radio" name="rightToWork" value="Yes, no visa needed"> Yes, no visa needed</label><label><input type="radio" name="rightToWork" value="Yes, with a visa"> Yes, with a visa</label><label><input type="radio" name="rightToWork" value="I would need sponsorship"> I'd need sponsorship</label></div>
+      </fieldset>
+      <fieldset id="f-dbs"><legend>Do you have an enhanced DBS check?</legend>
+        <div class="chips"><label><input type="radio" name="dbs" value="Yes, on the Update Service"> Yes, on the Update Service</label><label><input type="radio" name="dbs" value="Yes, not on the Update Service"> Yes, not on the Update Service</label><label><input type="radio" name="dbs" value="No, I'll need a new one"> No, I'll need a new one</label></div>
+      </fieldset>
+    </div>
+
+    <div class="step" data-step="2" hidden>
+      <h3 tabindex="-1">About you</h3>
+      <div class="row2">
+        <div class="field"><label for="first">First name</label><input id="first" name="firstName" type="text" autocomplete="given-name"></div>
+        <div class="field"><label for="last">Last name</label><input id="last" name="lastName" type="text" autocomplete="family-name"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="postcode">Postcode<span class="hint">So we can offer work near you</span></label><input id="postcode" name="postcode" type="text" autocomplete="postal-code" style="text-transform:uppercase"></div>
+        <div class="field"><label for="start">When could you start?</label><select id="start" name="start"><option value="">Choose one</option><option>Straight away</option><option>Within 2 weeks</option><option>Within a month</option><option>In more than a month</option></select></div>
+      </div>
+      <div class="field"><label for="cv">Upload your CV <span class="hint" style="display:inline">(optional)</span><span class="hint">PDF or Word, up to 5 MB. No CV? No problem.</span></label><input id="cv" name="cv" type="file" accept=".pdf,.doc,.docx"></div>
+      <div class="field"><label for="heard">How did you hear about us? <span class="hint" style="display:inline">(optional)</span></label><select id="heard" name="heard"><option value="">Choose one</option><option>Job website</option><option>Facebook or Instagram</option><option>Google</option><option>A friend or colleague</option><option>Other</option></select></div>
+      <div class="field"><label for="more">Anything else you'd like us to know? <span class="hint" style="display:inline">(optional)</span></label><textarea id="more" name="message"></textarea></div>
+      <fieldset id="f-consent"><div class="chips"><label><input type="checkbox" id="consent" name="consent" value="yes"> I agree that Collaborative Health Care can store my details to process my application.</label></div></fieldset>
+    </div>
+
+    <div class="step" data-step="3" hidden>
+      <h3 tabindex="-1">Check your answers</h3>
+      <dl class="review" id="review"></dl>
+    </div>
+
+    <div class="nav">
+      <button type="button" class="btn ghost" id="back" hidden>Back</button>
+      <button type="submit" class="btn ink" id="next" style="margin-left:auto">Continue</button>
+    </div>
+  </form>
+
+  <div class="donebox" id="done" tabindex="-1" hidden>
+    <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="var(--sun)"/><path d="M22 37 l10 10 l19 -21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h3>Application sent</h3>
+    <p style="margin-inline:auto">Thank you, <span id="d-name"></span>. Our recruitment team will call you to talk about your preferences. Questions? Call 01753 526507.</p>
+    <p class="note" id="d-prev" hidden style="margin-inline:auto">Preview only: this form isn't connected to an inbox yet, so nothing was sent.</p>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <div><a href="index.html" class="flogo" aria-label="Collaborative Health Care, home"><svg viewBox="0 0 348 124" height="64" aria-hidden="true" focusable="false"><svg x="0" y="0" width="120" height="120" viewBox="0 0 48 48"><circle cx="15" cy="8.5" r="4.6" fill="#1f9fc6"/><circle cx="33" cy="8.5" r="4.6" fill="#e0483f"/>
+<path d="M23.4 43 C14 36 5 29 6.5 21.5 C8 15.5 15.5 14.5 21.5 19.5" fill="none" stroke="#1f9fc6" stroke-width="5.2" stroke-linecap="round"/>
+<path d="M24.6 43 C34 36 43 29 41.5 21.5 C40 15.5 32.5 14.5 26.5 19.5" fill="none" stroke="#e0483f" stroke-width="5.2" stroke-linecap="round"/></svg><path d="M150.849609375 48.3984375C156.427734375 48.3984375 160.677734375 44.9453125 161.5078125 39.5498046875H157.05859375C156.361328125 42.6875 154.037109375 44.4638671875 150.8828125 44.4638671875C146.333984375 44.4638671875 143.611328125 40.9609375 143.611328125 35.6484375C143.611328125 30.302734375 146.3505859375 26.7998046875 150.8828125 26.7998046875C154.0537109375 26.7998046875 156.3779296875 28.5927734375 157.0419921875 31.7470703125H161.5078125C160.677734375 26.3349609375 156.427734375 22.865234375 150.849609375 22.865234375C144.0263671875 22.865234375 139.1953125 27.87890625 139.1953125 35.6484375C139.1953125 43.3681640625 144.0263671875 48.3984375 150.849609375 48.3984375ZM172.33203125 48.3984375C177.4951171875 48.3984375 180.9814453125 44.6962890625 180.9814453125 39.2509765625C180.9814453125 33.8056640625 177.4951171875 30.0703125 172.33203125 30.0703125C167.1689453125 30.0703125 163.6826171875 33.8056640625 163.6826171875 39.2509765625C163.6826171875 44.6962890625 167.1689453125 48.3984375 172.33203125 48.3984375ZM172.33203125 44.8955078125C169.6259765625 44.8955078125 167.916015625 42.75390625 167.916015625 39.2509765625C167.916015625 35.7314453125 169.642578125 33.5732421875 172.33203125 33.5732421875C175.0048828125 33.5732421875 176.7314453125 35.748046875 176.7314453125 39.2509765625C176.7314453125 42.7373046875 175.021484375 44.8955078125 172.33203125 44.8955078125ZM188.0537109375 23.263671875H183.8701171875V48.0H188.0537109375ZM195.9560546875 23.263671875H191.7724609375V48.0H195.9560546875ZM205.0205078125 48.2822265625C207.8759765625 48.2822265625 209.353515625 47.0869140625 210.18359375 45.5263671875H210.25V48.0H214.3671875V36.046875C214.3671875 32.39453125 211.6611328125 30.1201171875 207.095703125 30.1201171875C202.513671875 30.1201171875 199.658203125 32.427734375 199.458984375 35.9140625H203.4931640625C203.609375 34.4365234375 204.970703125 33.3740234375 207.0126953125 33.3740234375C209.021484375 33.3740234375 210.216796875 34.4365234375 210.216796875 35.9306640625V36.0634765625C210.216796875 37.2587890625 209.1044921875 37.30859375 205.8505859375 37.673828125C202.2314453125 38.0556640625 198.9609375 39.03515625 198.9609375 43.01953125C198.9609375 46.5224609375 201.5341796875 48.2822265625 205.0205078125 48.2822265625ZM206.0498046875 45.177734375C204.2236328125 45.177734375 203.044921875 44.3642578125 203.044921875 42.986328125C203.044921875 41.392578125 204.572265625 40.7451171875 206.365234375 40.4794921875C208.091796875 40.2138671875 209.71875 39.9482421875 210.2333984375 39.6162109375V41.5087890625C210.2333984375 43.55078125 208.7890625 45.177734375 206.0498046875 45.177734375ZM227.5322265625 48.3486328125C232.1142578125 48.3486328125 235.119140625 44.6796875 235.119140625 39.2177734375C235.119140625 33.822265625 232.064453125 30.1201171875 227.548828125 30.1201171875C225.2744140625 30.1201171875 223.4150390625 31.033203125 222.2861328125 32.958984375H222.2529296875V23.263671875H218.0693359375V48.0H222.1865234375V45.3271484375H222.2197265625C223.3154296875 47.3525390625 225.2412109375 48.3486328125 227.5322265625 48.3486328125ZM226.552734375 44.845703125C223.8134765625 44.845703125 222.0205078125 42.6376953125 222.0205078125 39.2177734375C222.0205078125 35.814453125 223.8134765625 33.58984375 226.552734375 33.58984375C229.142578125 33.58984375 230.8857421875 35.5986328125 230.8857421875 39.2177734375C230.8857421875 42.853515625 229.142578125 44.845703125 226.552734375 44.845703125ZM245.8603515625 48.3984375C251.0234375 48.3984375 254.509765625 44.6962890625 254.509765625 39.2509765625C254.509765625 33.8056640625 251.0234375 30.0703125 245.8603515625 30.0703125C240.697265625 30.0703125 237.2109375 33.8056640625 237.2109375 39.2509765625C237.2109375 44.6962890625 240.697265625 48.3984375 245.8603515625 48.3984375ZM245.8603515625 44.8955078125C243.154296875 44.8955078125 241.4443359375 42.75390625 241.4443359375 39.2509765625C241.4443359375 35.7314453125 243.1708984375 33.5732421875 245.8603515625 33.5732421875C248.533203125 33.5732421875 250.259765625 35.748046875 250.259765625 39.2509765625C250.259765625 42.7373046875 248.5498046875 44.8955078125 245.8603515625 44.8955078125ZM257.3984375 48.0H261.58203125V38.072265625C261.58203125 35.3330078125 263.1259765625 33.955078125 265.1181640625 33.955078125C265.9482421875 33.955078125 266.7783203125 34.0380859375 267.09375 34.087890625V30.369140625C266.76171875 30.3359375 266.296875 30.302734375 265.732421875 30.302734375C263.474609375 30.302734375 262.1298828125 31.365234375 261.482421875 33.3740234375H261.4326171875V30.46875H257.3984375ZM274.8466796875 48.2822265625C277.7021484375 48.2822265625 279.1796875 47.0869140625 280.009765625 45.5263671875H280.076171875V48.0H284.193359375V36.046875C284.193359375 32.39453125 281.4873046875 30.1201171875 276.921875 30.1201171875C272.33984375 30.1201171875 269.484375 32.427734375 269.28515625 35.9140625H273.3193359375C273.435546875 34.4365234375 274.796875 33.3740234375 276.8388671875 33.3740234375C278.84765625 33.3740234375 280.04296875 34.4365234375 280.04296875 35.9306640625V36.0634765625C280.04296875 37.2587890625 278.9306640625 37.30859375 275.6767578125 37.673828125C272.0576171875 38.0556640625 268.787109375 39.03515625 268.787109375 43.01953125C268.787109375 46.5224609375 271.3603515625 48.2822265625 274.8466796875 48.2822265625ZM275.8759765625 45.177734375C274.0498046875 45.177734375 272.87109375 44.3642578125 272.87109375 42.986328125C272.87109375 41.392578125 274.3984375 40.7451171875 276.19140625 40.4794921875C277.91796875 40.2138671875 279.544921875 39.9482421875 280.0595703125 39.6162109375V41.5087890625C280.0595703125 43.55078125 278.615234375 45.177734375 275.8759765625 45.177734375ZM297.142578125 30.46875H293.5732421875V25.6875H289.373046875V30.46875H286.318359375V33.8388671875H289.373046875V43.583984375C289.373046875 46.5888671875 291.0498046875 48.0 294.619140625 48.0H297.142578125V44.6298828125H295.349609375C293.98828125 44.6298828125 293.5732421875 44.21484375 293.5732421875 42.9697265625V33.8388671875H297.142578125ZM299.7822265625 48.0H303.9658203125V30.46875H299.7822265625ZM301.8740234375 27.8623046875C303.3017578125 27.8623046875 304.380859375 26.8330078125 304.380859375 25.4716796875C304.380859375 24.126953125 303.3017578125 23.09765625 301.8740234375 23.09765625C300.4462890625 23.09765625 299.3671875 24.126953125 299.3671875 25.4716796875C299.3671875 26.8330078125 300.4462890625 27.8623046875 301.8740234375 27.8623046875ZM312.71484375 48.0H317.296875L323.8876953125 30.46875H319.5048828125L316.3505859375 39.599609375C315.90234375 40.9775390625 315.4873046875 42.3720703125 315.072265625 43.75C314.640625 42.3720703125 314.208984375 40.9775390625 313.7607421875 39.599609375L310.556640625 30.46875H306.1240234375ZM333.7822265625 48.3984375C337.8828125 48.3984375 341.13671875 46.0244140625 341.80078125 42.587890625H337.8828125C337.4013671875 44.08203125 335.990234375 45.0947265625 333.8818359375 45.0947265625C331.0595703125 45.0947265625 329.4326171875 43.185546875 329.3330078125 40.330078125H342.0166015625V39.1845703125C342.0166015625 33.8056640625 338.6630859375 30.0703125 333.6162109375 30.0703125C328.7021484375 30.0703125 325.232421875 33.921875 325.232421875 39.2509765625C325.232421875 44.5634765625 328.51953125 48.3984375 333.7822265625 48.3984375ZM329.3662109375 37.44140625C329.6484375 34.9345703125 331.2587890625 33.390625 333.6826171875 33.390625C336.1064453125 33.390625 337.7333984375 34.9345703125 337.9990234375 37.44140625Z" fill="#ffffff"/><path d="M140.05859375 88.0H144.44140625V77.275390625H155.8466796875V88.0H160.24609375V63.263671875H155.8466796875V73.4736328125H144.44140625V63.263671875H140.05859375ZM171.900390625 88.3984375C176.0009765625 88.3984375 179.2548828125 86.0244140625 179.9189453125 82.587890625H176.0009765625C175.51953125 84.08203125 174.1083984375 85.0947265625 172.0 85.0947265625C169.177734375 85.0947265625 167.55078125 83.185546875 167.451171875 80.330078125H180.134765625V79.1845703125C180.134765625 73.8056640625 176.78125 70.0703125 171.734375 70.0703125C166.8203125 70.0703125 163.3505859375 73.921875 163.3505859375 79.2509765625C163.3505859375 84.5634765625 166.6376953125 88.3984375 171.900390625 88.3984375ZM167.484375 77.44140625C167.7666015625 74.9345703125 169.376953125 73.390625 171.80078125 73.390625C174.224609375 73.390625 175.8515625 74.9345703125 176.1171875 77.44140625ZM188.3193359375 88.2822265625C191.1748046875 88.2822265625 192.65234375 87.0869140625 193.482421875 85.5263671875H193.548828125V88.0H197.666015625V76.046875C197.666015625 72.39453125 194.9599609375 70.1201171875 190.39453125 70.1201171875C185.8125 70.1201171875 182.95703125 72.427734375 182.7578125 75.9140625H186.7919921875C186.908203125 74.4365234375 188.26953125 73.3740234375 190.3115234375 73.3740234375C192.3203125 73.3740234375 193.515625 74.4365234375 193.515625 75.9306640625V76.0634765625C193.515625 77.2587890625 192.4033203125 77.30859375 189.1494140625 77.673828125C185.5302734375 78.0556640625 182.259765625 79.03515625 182.259765625 83.01953125C182.259765625 86.5224609375 184.8330078125 88.2822265625 188.3193359375 88.2822265625ZM189.3486328125 85.177734375C187.5224609375 85.177734375 186.34375 84.3642578125 186.34375 82.986328125C186.34375 81.392578125 187.87109375 80.7451171875 189.6640625 80.4794921875C191.390625 80.2138671875 193.017578125 79.9482421875 193.5322265625 79.6162109375V81.5087890625C193.5322265625 83.55078125 192.087890625 85.177734375 189.3486328125 85.177734375ZM205.5517578125 63.263671875H201.3681640625V88.0H205.5517578125ZM218.517578125 70.46875H214.9482421875V65.6875H210.748046875V70.46875H207.693359375V73.8388671875H210.748046875V83.583984375C210.748046875 86.5888671875 212.4248046875 88.0 215.994140625 88.0H218.517578125V84.6298828125H216.724609375C215.36328125 84.6298828125 214.9482421875 84.21484375 214.9482421875 82.9697265625V73.8388671875H218.517578125ZM225.3408203125 78.0888671875C225.3408203125 75.1005859375 226.984375 73.7890625 229.17578125 73.7890625C231.4169921875 73.7890625 232.7119140625 75.1337890625 232.7119140625 77.70703125V88.0H236.912109375V77.04296875C236.912109375 72.5439453125 234.322265625 70.1201171875 230.6533203125 70.1201171875C228.2958984375 70.1201171875 226.5361328125 71.1328125 225.3408203125 73.0419921875V63.263671875H221.1572265625V88.0H225.3408203125ZM259.3076171875 88.3984375C264.8857421875 88.3984375 269.1357421875 84.9453125 269.9658203125 79.5498046875H265.5166015625C264.8193359375 82.6875 262.4951171875 84.4638671875 259.3408203125 84.4638671875C254.7919921875 84.4638671875 252.0693359375 80.9609375 252.0693359375 75.6484375C252.0693359375 70.302734375 254.80859375 66.7998046875 259.3408203125 66.7998046875C262.51171875 66.7998046875 264.8359375 68.5927734375 265.5 71.7470703125H269.9658203125C269.1357421875 66.3349609375 264.8857421875 62.865234375 259.3076171875 62.865234375C252.484375 62.865234375 247.6533203125 67.87890625 247.6533203125 75.6484375C247.6533203125 83.3681640625 252.484375 88.3984375 259.3076171875 88.3984375ZM278.2998046875 88.2822265625C281.1552734375 88.2822265625 282.6328125 87.0869140625 283.462890625 85.5263671875H283.529296875V88.0H287.646484375V76.046875C287.646484375 72.39453125 284.9404296875 70.1201171875 280.375 70.1201171875C275.79296875 70.1201171875 272.9375 72.427734375 272.73828125 75.9140625H276.7724609375C276.888671875 74.4365234375 278.25 73.3740234375 280.2919921875 73.3740234375C282.30078125 73.3740234375 283.49609375 74.4365234375 283.49609375 75.9306640625V76.0634765625C283.49609375 77.2587890625 282.3837890625 77.30859375 279.1298828125 77.673828125C275.5107421875 78.0556640625 272.240234375 79.03515625 272.240234375 83.01953125C272.240234375 86.5224609375 274.8134765625 88.2822265625 278.2998046875 88.2822265625ZM279.3291015625 85.177734375C277.5029296875 85.177734375 276.32421875 84.3642578125 276.32421875 82.986328125C276.32421875 81.392578125 277.8515625 80.7451171875 279.64453125 80.4794921875C281.37109375 80.2138671875 282.998046875 79.9482421875 283.5126953125 79.6162109375V81.5087890625C283.5126953125 83.55078125 282.068359375 85.177734375 279.3291015625 85.177734375ZM291.3486328125 88.0H295.5322265625V78.072265625C295.5322265625 75.3330078125 297.076171875 73.955078125 299.068359375 73.955078125C299.8984375 73.955078125 300.728515625 74.0380859375 301.0439453125 74.087890625V70.369140625C300.7119140625 70.3359375 300.2470703125 70.302734375 299.6826171875 70.302734375C297.4248046875 70.302734375 296.080078125 71.365234375 295.4326171875 73.3740234375H295.3828125V70.46875H291.3486328125ZM311.1875 88.3984375C315.2880859375 88.3984375 318.5419921875 86.0244140625 319.2060546875 82.587890625H315.2880859375C314.806640625 84.08203125 313.3955078125 85.0947265625 311.287109375 85.0947265625C308.46484375 85.0947265625 306.837890625 83.185546875 306.73828125 80.330078125H319.421875V79.1845703125C319.421875 73.8056640625 316.068359375 70.0703125 311.021484375 70.0703125C306.107421875 70.0703125 302.6376953125 73.921875 302.6376953125 79.2509765625C302.6376953125 84.5634765625 305.9248046875 88.3984375 311.1875 88.3984375ZM306.771484375 77.44140625C307.0537109375 74.9345703125 308.6640625 73.390625 311.087890625 73.390625C313.51171875 73.390625 315.138671875 74.9345703125 315.404296875 77.44140625Z" fill="#ffb3ad"/><path d="M142.970703125 114.0H144.833984375L148.5166015625 105.5625C148.912109375 104.6572265625 149.263671875 103.7431640625 149.6064453125 102.837890625C149.650390625 103.7431640625 149.7119140625 104.6572265625 149.80859375 105.5625L150.705078125 114.0H152.55078125L158.3076171875 100.904296875H156.6201171875L153.1572265625 109.078125C152.69140625 110.1767578125 152.2431640625 111.275390625 151.8212890625 112.3740234375C151.7685546875 111.275390625 151.6806640625 110.1767578125 151.5751953125 109.078125L150.7841796875 100.904296875H148.9560546875L145.4404296875 109.078125C144.95703125 110.1943359375 144.5087890625 111.310546875 144.0869140625 112.4267578125C144.04296875 111.310546875 143.9638671875 110.1943359375 143.8671875 109.078125L143.1025390625 100.904296875H141.5732421875ZM161.3046875 114.2109375C163.466796875 114.2109375 165.0400390625 113.0068359375 165.681640625 111.2314453125H164.1875C163.748046875 112.1982421875 162.74609375 112.8662109375 161.392578125 112.8662109375C159.6083984375 112.8662109375 159.142578125 111.64453125 159.142578125 110.3349609375C159.142578125 110.2734375 159.142578125 110.203125 159.142578125 110.1416015625C163.7568359375 110.09765625 165.9716796875 109.2890625 165.9716796875 107.1005859375C165.9716796875 105.4482421875 164.7060546875 104.5078125 162.81640625 104.5078125C159.880859375 104.5078125 157.666015625 106.79296875 157.666015625 110.2470703125C157.666015625 113.015625 159.16015625 114.2109375 161.3046875 114.2109375ZM159.2919921875 108.8759765625C159.669921875 107.197265625 160.7333984375 105.861328125 162.6669921875 105.861328125C163.853515625 105.861328125 164.46875 106.3359375 164.46875 107.1181640625C164.46875 108.2958984375 163.3173828125 108.849609375 159.2919921875 108.8759765625ZM175.3056640625 114.2109375C177.3974609375 114.2109375 179.1025390625 112.8046875 179.6650390625 110.9765625H178.126953125C177.6435546875 112.1103515625 176.73828125 112.857421875 175.349609375 112.857421875C173.8818359375 112.857421875 173.134765625 111.8994140625 173.134765625 110.3525390625C173.134765625 108.1025390625 174.435546875 105.861328125 176.685546875 105.861328125C178.056640625 105.861328125 178.6455078125 106.65234375 178.6806640625 107.7421875H180.1923828125C180.25390625 105.8701171875 178.8388671875 104.5078125 176.7294921875 104.5078125C173.6181640625 104.5078125 171.623046875 107.478515625 171.623046875 110.3876953125C171.623046875 112.6728515625 173.046875 114.2109375 175.3056640625 114.2109375ZM184.3408203125 114.17578125C185.544921875 114.17578125 186.6875 113.666015625 187.53125 112.59375H187.548828125L187.3203125 114.0H188.779296875L190.3173828125 104.71875H188.8583984375L188.6298828125 106.08984375H188.6123046875C188.1904296875 105.052734375 187.1357421875 104.54296875 185.931640625 104.54296875C183.5146484375 104.54296875 181.5810546875 106.494140625 181.1064453125 109.359375C180.640625 112.2158203125 181.923828125 114.17578125 184.3408203125 114.17578125ZM184.7890625 112.8310546875C183.1806640625 112.8310546875 182.2490234375 111.6357421875 182.6181640625 109.359375C182.99609375 107.0830078125 184.33203125 105.87890625 185.9404296875 105.87890625C187.6630859375 105.87890625 188.5244140625 107.2587890625 188.1728515625 109.359375C187.830078125 111.4599609375 186.51171875 112.8310546875 184.7890625 112.8310546875ZM191.0029296875 114.0H192.4970703125L193.4462890625 108.287109375C193.701171875 106.7138671875 194.703125 106.01953125 195.7314453125 106.01953125C196.162109375 106.01953125 196.513671875 106.08984375 196.6279296875 106.125L196.8740234375 104.630859375C196.759765625 104.61328125 196.5224609375 104.578125 196.25 104.578125C195.08984375 104.578125 194.2548828125 105.2197265625 193.75390625 106.177734375H193.71875L193.96484375 104.71875H192.541015625ZM200.6796875 114.2109375C202.841796875 114.2109375 204.4150390625 113.0068359375 205.056640625 111.2314453125H203.5625C203.123046875 112.1982421875 202.12109375 112.8662109375 200.767578125 112.8662109375C198.9833984375 112.8662109375 198.517578125 111.64453125 198.517578125 110.3349609375C198.517578125 110.2734375 198.517578125 110.203125 198.517578125 110.1416015625C203.1318359375 110.09765625 205.3466796875 109.2890625 205.3466796875 107.1005859375C205.3466796875 105.4482421875 204.0810546875 104.5078125 202.19140625 104.5078125C199.255859375 104.5078125 197.041015625 106.79296875 197.041015625 110.2470703125C197.041015625 113.015625 198.53515625 114.2109375 200.6796875 114.2109375ZM198.6669921875 108.8759765625C199.044921875 107.197265625 200.1083984375 105.861328125 202.0419921875 105.861328125C203.228515625 105.861328125 203.84375 106.3359375 203.84375 107.1181640625C203.84375 108.2958984375 202.6923828125 108.849609375 198.6669921875 108.8759765625Z" fill="#9be6f7"/></svg></a><h3 class="sr">Collaborative Health Care</h3><p>Home care, supported living, children's activities and healthcare staffing from Burnham, Buckinghamshire.</p></div>
+  <div><h3>Recruitment</h3><p>01753 526507<br>info@collaborativehealthcare.co.uk</p></div>
+  <div><h3>Pages</h3><p><a href="index.html#services">Services</a><br><a href="index.html#about">About us</a><br><a href="careers.html">Careers</a><br><a href="index.html#contact">Contact</a></p></div>
+  <p class="legal">© 2026 Collaborative Health Care Ltd. Company number 09053934. Registered office: Dorney House, Suite 6, 46–48a High Street, Burnham SL1 7JP. Website by Loom Web Agency.</p>
+</div></footer>
+
+<script>
+{
+  const FORM_ENDPOINT = ''; // Set to your form handler URL when the site goes live.
+  const KEY = 'chc-application-draft';
+  const AREAS = {home:'Home care visits',supported:'Supported living',carehome:'Care and nursing homes',hospital:'Hospitals',children:"Children's activities"};
+  const form = document.getElementById('app'), steps = [...form.querySelectorAll('.step')];
+  const prog = [...document.querySelectorAll('#progress li')], sum = document.getElementById('errsum');
+  const back = document.getElementById('back'), next = document.getElementById('next');
+  const rankBox = document.getElementById('rank'), rankList = document.getElementById('rank-list');
+  let cur = 0, order = [];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const vals = n => [...form.querySelectorAll(`[name=${n}]:checked`)].map(i => i.value);
+  const val = n => { const el = form.elements[n]; return el ? (el.value || '').trim() : ''; };
+
+  function drawRank() {
+    const picked = vals('areas');
+    order = order.filter(a => picked.includes(a)).concat(picked.filter(a => !order.includes(a)));
+    rankBox.hidden = order.length < 2;
+    rankList.innerHTML = order.map((a, i) => `<li><span class="n">${i + 1}</span><span class="t">${esc(AREAS[a])}${i === 0 ? '<small>First choice</small>' : ''}</span>
+      <button type="button" data-mv="${a}" data-d="-1" aria-label="Move ${esc(AREAS[a])} up" ${i === 0 ? 'disabled' : ''}>&uarr;</button>
+      <button type="button" data-mv="${a}" data-d="1" aria-label="Move ${esc(AREAS[a])} down" ${i === order.length - 1 ? 'disabled' : ''}>&darr;</button></li>`).join('');
+  }
+  rankList.addEventListener('click', e => {
+    const b = e.target.closest('button[data-mv]'); if (!b) return;
+    const i = order.indexOf(b.dataset.mv), j = i + Number(b.dataset.d);
+    [order[i], order[j]] = [order[j], order[i]]; drawRank(); save();
+    const again = rankList.querySelector(`button[data-mv="${b.dataset.mv}"][data-d="${b.dataset.d}"]`);
+    (again && !again.disabled ? again : rankList.querySelector(`button[data-mv="${b.dataset.mv}"]:not(:disabled)`))?.focus();
+  });
+
+  function toggleNurse() { document.getElementById('nurse').hidden = val('role') !== 'Registered nurse' && !vals('role').includes('Registered nurse'); }
+
+  function rules(i) {
+    const e = [], need = (ok, id, msg) => { if (!ok) e.push({ id, msg }); };
+    if (i === 0) {
+      need(vals('areas').length, 'f-areas', 'Choose at least one type of work');
+      need(vals('role').length, 'f-role', 'Choose the role you are applying for');
+      if (vals('role')[0] === 'Registered nurse') need(/^\d{2}[A-Z]\d{4}[A-Z]$/i.test(val('nmcPin').replace(/\s/g, '')), 'pin', 'Enter your NMC PIN, for example 12A3456E');
+      need(vals('hours').length, 'f-hours', 'Choose the hours you want');
+      need(vals('shifts').length, 'f-shifts', 'Choose at least one shift');
+      need(vals('travel').length, 'f-travel', 'Tell us how you will get to work');
+    } else if (i === 1) {
+      need(val('experience'), 'years', 'Choose how much care experience you have');
+      need(vals('rightToWork').length, 'f-rtw', 'Tell us about your right to work in the UK');
+      need(vals('dbs').length, 'f-dbs', 'Tell us about your DBS check');
+    } else if (i === 2) {
+      need(val('firstName'), 'first', 'Enter your first name');
+      need(val('lastName'), 'last', 'Enter your last name');
+      need(/^\S+@\S+\.\S+$/.test(val('email')), 'email', 'Enter a valid email address, like name@example.com');
+      need(val('phone').replace(/\D/g, '').length >= 10, 'phone', 'Enter a phone number with at least 10 digits');
+      need(/^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i.test(val('postcode')), 'postcode', 'Enter a full UK postcode, like SL1 7JP');
+      need(val('start'), 'start', 'Choose when you could start');
+      need(document.getElementById('consent').checked, 'f-consent', 'Tick the box to agree we can store your details');
+      const cv = document.getElementById('cv').files[0];
+      if (cv) need(cv.size <= 5 * 1024 * 1024, 'cv', 'Your CV must be 5 MB or smaller');
+    }
+    return e;
+  }
+
+  function showErrors(e) {
+    form.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+    if (!e.length) { sum.hidden = true; return; }
+    e.forEach(x => document.getElementById(x.id).setAttribute('aria-invalid', 'true'));
+    sum.innerHTML = `<b>There ${e.length === 1 ? 'is a problem' : 'are ' + e.length + ' problems'} to fix</b><ul>${e.map(x => `<li><a href="#${x.id}">${esc(x.msg)}</a></li>`).join('')}</ul>`;
+    sum.hidden = false; sum.focus();
+  }
+  sum.addEventListener('click', ev => {
+    const a = ev.target.closest('a'); if (!a) return; ev.preventDefault();
+    const t = document.getElementById(a.getAttribute('href').slice(1));
+    (t.matches('input,select,textarea') ? t : t.querySelector('input'))?.focus();
+  });
+
+  function review() {
+    const rows = [
+      ['Work you prefer, in order', order.map((a, i) => `${i + 1}. ${AREAS[a]}`).join('\n'), 0],
+      ['Role', vals('role')[0] + (vals('role')[0] === 'Registered nurse' ? ` (${val('nurseType')}, PIN ${val('nmcPin').toUpperCase()})` : ''), 0],
+      ['Hours', vals('hours').join(', '), 0], ['Shifts', vals('shifts').join(', '), 0], ['Getting to work', vals('travel')[0], 0],
+      ['Experience', val('experience'), 1], ['Qualifications', vals('quals').join(', ') || 'None yet', 1],
+      ['Experience with', vals('skills').join(', ') || 'Not given', 1], ['Right to work', vals('rightToWork')[0], 1], ['DBS', vals('dbs')[0], 1],
+      ['Name', val('firstName') + ' ' + val('lastName'), 2], ['Email', val('email'), 2], ['Mobile', val('phone'), 2],
+      ['Postcode', val('postcode').toUpperCase(), 2], ['Can start', val('start'), 2],
+      ['CV', document.getElementById('cv').files[0]?.name || 'Not uploaded', 2]
+    ];
+    document.getElementById('review').innerHTML = rows.map(([k, v, s]) => `<div><dt>${esc(k)}</dt><dd>${esc(v).replace(/\n/g, '<br>')}<br><button type="button" class="linkbtn" data-go="${s}">Change<span style="position:absolute;left:-9999px"> ${esc(k.toLowerCase())}</span></button></dd></div>`).join('');
+  }
+  document.getElementById('review').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) show(Number(b.dataset.go)); });
+
+  function show(i) {
+    cur = i; steps.forEach((s, k) => s.hidden = k !== i);
+    prog.forEach((p, k) => { p.className = k < i ? 'done' : k === i ? 'on' : ''; k === i ? p.setAttribute('aria-current', 'step') : p.removeAttribute('aria-current'); });
+    back.hidden = i === 0; next.textContent = i === 3 ? 'Send application' : 'Continue';
+    sum.hidden = true; if (i === 3) review();
+    document.getElementById('apply').scrollIntoView({ block: 'start' });
+    steps[i].querySelector('h3').focus({ preventScroll: true });
+  }
+  back.addEventListener('click', () => show(cur - 1));
+
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const e = rules(cur); showErrors(e); if (e.length) return;
+    if (cur < 3) { show(cur + 1); return; }
+    const fd = new FormData(form); fd.set('preferenceOrder', order.map(a => AREAS[a]).join(' > '));
+    next.disabled = true; next.textContent = 'Sending…';
+    if (FORM_ENDPOINT) {
+      try { const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: fd }); if (!r.ok) throw 0; }
+      catch (x) { next.disabled = false; next.textContent = 'Send application'; showErrors([{ id: 'review', msg: "Your application didn't send. Check your connection and try again, or call 01753 526507." }]); return; }
+    } else document.getElementById('d-prev').hidden = false;
+    try { localStorage.removeItem(KEY); } catch (x) {}
+    form.hidden = true; document.getElementById('progress').hidden = true;
+    document.getElementById('d-name').textContent = val('firstName');
+    const d = document.getElementById('done'); d.hidden = false; d.focus();
+  });
+
+  function save() {
+    const data = { order, step: cur };
+    for (const el of form.elements) {
+      if (!el.name || el.type === 'file') continue;
+      if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) (data[el.name] ||= []).push(el.value); }
+      else data[el.name] = el.value;
+    }
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (x) {}
+  }
+  function restore() {
+    let data; try { data = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (x) {}
+    if (!data) return;
+    for (const el of form.elements) {
+      if (!el.name || el.type === 'file' || !(el.name in data)) continue;
+      if (el.type === 'checkbox' || el.type === 'radio') el.checked = [].concat(data[el.name]).includes(el.value);
+      else el.value = data[el.name];
+    }
+    order = Array.isArray(data.order) ? data.order.filter(a => AREAS[a]) : [];
+  }
+
+  form.addEventListener('change', e => { if (e.target.name === 'areas') drawRank(); if (e.target.name === 'role') toggleNurse(); save(); });
+  form.addEventListener('input', save);
+  restore(); drawRank(); toggleNurse();
+  steps.forEach((s, k) => s.hidden = k !== 0); prog[0].className = 'on'; prog[0].setAttribute('aria-current', 'step');
+}
+</script>
+<script>
+{
+  const top = document.querySelector('.top'), btn = top && top.querySelector('.menu');
+  if (btn) {
+    const set = open => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.lastElementChild.textContent = open ? 'Close' : 'Menu'; };
+    btn.addEventListener('click', () => set(!top.classList.contains('open')));
+    top.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => set(false)));
+  }
+}
+</script>
+</body>
+</html>
